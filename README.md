@@ -41,8 +41,29 @@ Open `http://localhost:5173`. The frontend uses `VITE_API_URL` to locate the API
 
 All `/api/tasks` routes require `Authorization: Bearer <token>`. Every task query is scoped to the authenticated user's ID, preventing users from accessing another account's tasks. The frontend stores the JWT in `sessionStorage` for the current browser tab session. For a higher-security production deployment, consider an HttpOnly, Secure, SameSite cookie design with CSRF protection and HTTPS.
 
-## Database initialization
-MongoDB creates the `todo_jwt_app` database and its `users` and `tasks` collections when the first records are inserted. Mongoose creates the schemas and indexes automatically. No manual SQL migration is needed.
+
+## Live Deployment
+
+TaskFlow is deployed and accessible online.
+
+- **Frontend:** https://taskflow-c4605.web.app
+- **Backend Health Check:** https://taskflow-backend-sjyu.onrender.com/api/health
+- **GitHub Repository:** https://github.com/saniyabhujel1/TaskFlow
+
+### Deployment Technologies
+
+- Firebase Hosting – Frontend deployment
+- Render – Backend deployment
+- MongoDB Atlas – Cloud database
+
+### Live Application Features
+
+- User registration and login
+- JWT-based authentication
+- Protected task dashboard
+- Create, view, update, and delete tasks
+- Mark tasks as completed or active
+- Persistent task storage using MongoDB Atlas
 
 ## Test checklist
 1. Sign up with a valid name, email, and password (minimum 8 characters).
