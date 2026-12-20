@@ -1,0 +1,398 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #302b3d;
+  background: #f2edff;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: #6651a5;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Auth Layout ===== */
+.auth-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.auth-card {
+  width: 420px;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #e4dcf5;
+  border-radius: 12px;
+}
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #8067bd;
+  color: #fff;
+  font-size: 23px;
+  font-weight: bold;
+}
+.brand-mark.small {
+  width: 32px;
+  height: 32px;
+  font-size: 17px;
+}
+.eyebrow {
+  margin: 18px 0 8px;
+  color: #8067bd;
+  font-size: 11px;
+  font-weight: bold;
+}
+.auth-card h1,
+.welcome h1 {
+  margin: 0 0 8px;
+  font-size: 27px;
+}
+.muted {
+  margin: 0;
+  color: #777184;
+  line-height: 1.5;
+}
+.auth-card form {
+  display: grid;
+  gap: 15px;
+  margin-top: 24px;
+}
+label {
+  display: grid;
+  gap: 7px;
+  color: #514b5e;
+  font-size: 13px;
+  font-weight: bold;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dcd5e9;
+  border-radius: 6px;
+  background: #fff;
+  color: #302b3d;
+}
+input:focus,
+textarea:focus {
+  outline: 2px solid #d9cdf5;
+  border-color: #8067bd;
+}
+textarea {
+  resize: vertical;
+}
+.primary {
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #8067bd;
+  color: #fff;
+  font-weight: bold;
+}
+.primary:hover {
+  background: #6d55a8;
+}
+.primary:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+.full {
+  width: 100%;
+  margin-top: 4px;
+}
+.switch {
+  margin: 20px 0 0;
+  text-align: center;
+  color: #777184;
+  font-size: 13px;
+}
+.alert {
+  margin-top: 16px;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fff0f0;
+  color: #a33b3b;
+  font-size: 13px;
+}
+
+/* ===== App Shell ===== */
+.app-shell {
+  min-height: 100vh;
+}
+.topbar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  background: #fff;
+  border-bottom: 1px solid #e4dcf5;
+}
+.brand,
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+.user-area {
+  color: #6f687b;
+  font-size: 13px;
+  font-weight: normal;
+}
+.ghost {
+  padding: 8px 12px;
+  border: 1px solid #dcd5e9;
+  border-radius: 6px;
+  background: #fff;
+  color: #514b5e;
+}
+
+/* ===== Dashboard ===== */
+.dashboard {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 38px 24px;
+}
+.welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+.welcome h1 {
+  font-size: 30px;
+}
+.progress-card,
+.create-card,
+.task-card,
+.empty {
+  background: #fff;
+  border: 1px solid #e4dcf5;
+  border-radius: 10px;
+}
+.progress-card {
+  width: 180px;
+  padding: 14px;
+}
+.progress-card strong {
+  display: block;
+  font-size: 20px;
+}
+.progress-card span {
+  color: #777184;
+  font-size: 12px;
+}
+.progress {
+  height: 6px;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #eee9f7;
+}
+.progress i {
+  display: block;
+  height: 100%;
+  background: #8067bd;
+}
+.create-card {
+  padding: 22px;
+  margin-bottom: 32px;
+}
+.section-heading h2,
+.list-heading h2 {
+  margin: 0;
+  font-size: 19px;
+}
+.task-form {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  gap: 14px;
+  align-items: end;
+  margin-top: 18px;
+}
+.task-form label {
+  font-size: 12px;
+}
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.count {
+  padding: 4px 8px;
+  border-radius: 12px;
+  background: #eae3f8;
+  color: #6651a5;
+  font-size: 12px;
+}
+.filters {
+  display: flex;
+  gap: 5px;
+}
+.filter {
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #777184;
+}
+.active-filter {
+  background: #eae3f8;
+  color: #6651a5;
+  font-weight: bold;
+}
+
+/* ===== Task Grid ===== */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.task-card {
+  min-height: 175px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+.task-top,
+.task-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.check {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #c9bfdc;
+  border-radius: 5px;
+  background: #fff;
+  color: #fff;
+}
+.check.checked {
+  border-color: #8067bd;
+  background: #8067bd;
+}
+.status {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: bold;
+}
+.pending {
+  background: #fff2d9;
+  color: #956b20;
+}
+.done {
+  background: #e6f5eb;
+  color: #3479
+}
+.task-card h3 {
+  margin: 14px 0 6px;
+  font-size: 15px;
+}
+.task-card.completed h3 {
+  color: #888;
+  text-decoration: line-through;
+}
+.task-description {
+  flex: 1;
+  margin: 0 0 14px;
+  color: #777184;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.task-footer {
+  padding-top: 10px;
+  border-top: 1px solid #eeeaf4;
+  color: #777184;
+  font-size: 11px;
+}
+.text-action {
+  padding: 4px 6px;
+  border: 0;
+  background: none;
+  color: #6651a5;
+  font-size: 11px;
+  font-weight: bold;
+}
+.text-action.danger {
+  color: #b34d58;
+}
+
+/* ===== Empty & Skeleton States ===== */
+.empty {
+  padding: 40px 20px;
+  border-style: dashed;
+  text-align: center;
+}
+.empty > div {
+  color: #8067bd;
+  font-size: 25px;
+}
+.empty h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+}
+.empty p {
+  color: #777184;
+  font-size: 13px;
+}
+.skeleton {
+  min-height: 175px;
+  padding: 20px;
+  border: 1px solid #e4dcf5;
+  border-radius: 10px;
+  background: #fff;
+}
+.skeleton i {
+  display: block;
+  width: 70%;
+  height: 9px;
+  margin: 14px 0;
+  border-radius: 5px;
+  background: #eeeaf4;
+}
+.skeleton i:first-child {
+  width: 28%;
+}
+.skeleton i:last-child {
+  width: 90%;
+}
+.notice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.notice button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 18px;
+}
